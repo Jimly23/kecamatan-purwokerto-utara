@@ -1,0 +1,1 @@
+var json_balaidesakarangwangkal_3 = {"type":"FeatureCollection","name":"balaidesakarangwangkal_3","crs":{"type":"name","properties":{"name":"urn:ogc:def:crs:OGC:1.3:CRS84"}},"features":[{"type":"Feature","properties":{"id":"1","nama":"Balai desa karangwangkal"},"geometry":{"type":"Point","coordinates":[109.257287092509401,-7.40543552604492]}}]}

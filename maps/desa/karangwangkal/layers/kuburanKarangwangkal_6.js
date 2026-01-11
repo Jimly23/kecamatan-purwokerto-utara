@@ -1,0 +1,1 @@
+var json_kuburanKarangwangkal_6 = {"type":"FeatureCollection","name":"kuburanKarangwangkal_6","crs":{"type":"name","properties":{"name":"urn:ogc:def:crs:OGC:1.3:CRS84"}},"features":[{"type":"Feature","properties":{"id":"1","nama":"makam karangwangkal"},"geometry":{"type":"Point","coordinates":[109.255136253307782,-7.403453871992774]}}]}

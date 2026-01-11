@@ -1,0 +1,1 @@
+var json_klinik_7 = {"type":"FeatureCollection","name":"klinik_7","crs":{"type":"name","properties":{"name":"urn:ogc:def:crs:OGC:1.3:CRS84"}},"features":[{"type":"Feature","properties":{"id":"1","nama":"Klinik Mafaza"},"geometry":{"type":"Point","coordinates":[109.250223460067488,-7.405724228850834]}}]}
